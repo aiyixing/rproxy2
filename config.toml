@@ -1,0 +1,39 @@
+# HTTP/HTTPS 代理服务器配置文件
+
+[[servers]]
+address = "127.0.0.1"
+port = 8080
+protocol = "HTTP"
+
+[[servers]]
+address = "127.0.0.1"
+port = 8443
+protocol = "HTTPS"
+
+# 基本认证配置（可选）
+# 如果启用，客户端需要提供用户名和密码才能使用代理
+# [auth]
+# username = "admin"
+# password = "password123"
+
+# TLS 配置（可选）
+# 用于 HTTPS 代理服务
+# [tls]
+# cert_file = "cert.pem"
+# key_file = "key.pem"
+
+# 日志配置
+[logging]
+level = "info"
+# file = "rproxy2.log"  # 取消注释以启用文件日志
+
+# IP 白名单（可选）
+# 只允许列表中的 IP 访问代理服务
+# ip_whitelist = [
+#     "127.0.0.1",
+#     "192.168.1.0/24"
+# ]
+
+# 请求速率限制（可选）
+# [rate_limit]
+# requests_per_minute = 60
